@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<web-app xmlns="http://xmlns.jcp.org/xml/ns/javaee"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://xmlns.jcp.org/xml/ns/javaee
+         http://xmlns.jcp.org/xml/ns/javaee/web-app_3_1.xsd"
+         version="3.1">
+
+     <servlet>
+     	<servlet-name>InsertServlet</servlet-name>
+     	<servlet-class>smartdesk.InsertServlet</servlet-class>
+     </servlet>
+     
+     <servlet-mapping>
+     	<servlet-name>InsertServlet</servlet-name>
+     	<url-pattern>/InsertServlet</url-pattern>
+     </servlet-mapping>
+     
+     <servlet>
+     	<servlet-name>GetAllServlet</servlet-name>
+     	<servlet-class>smartdesk.GetAllServlet</servlet-class>
+     </servlet>
+     
+     <servlet-mapping>
+     	<servlet-name>GetAllServlet</servlet-name>
+     	<url-pattern>/GetAllServlet</url-pattern>
+     </servlet-mapping>
+     
+     <servlet>
+    <servlet-name>DeleteReplyServlet</servlet-name>
+    <servlet-class>smartdesk.DeleteReplyServlet</servlet-class>
+</servlet>
+
+<servlet-mapping>
+    <servlet-name>DeleteReplyServlet</servlet-name>
+    <url-pattern>/deleteReply</url-pattern>
+</servlet-mapping>
+     
+<servlet>
+     	<servlet-name>FeedBackInsertServlet</servlet-name>
+     	<servlet-class>smartdesk.FeedBackInsertServlet</servlet-class>
+     </servlet>
+     
+     <servlet-mapping>
+     	<servlet-name>FeedBackInsertServlet</servlet-name>
+     	<url-pattern>/FeedBackInsertServlet</url-pattern>
+     </servlet-mapping>
+ <servlet>
+     	<servlet-name>SAInsertServlet</servlet-name>
+     	<servlet-class>smartdesk.SAInsertServlet</servlet-class>
+     </servlet>
+     
+     <servlet-mapping>
+     	<servlet-name>SAInsertServlet</servlet-name>
+     	<url-pattern>/UserInsertServlet</url-pattern>
+     </servlet-mapping>
+     
+     <servlet>
+     	<servlet-name>SADeleteServlet</servlet-name>
+     	<servlet-class>smartdesk.SADeleteServlet</servlet-class>
+     </servlet>
+     
+     <servlet-mapping>
+     	<servlet-name>SADeleteServlet</servlet-name>
+     	<url-pattern>/userDeleteServlet</url-pattern>
+     </servlet-mapping>
+     
+     <servlet>
+     	<servlet-name>SAUpdateProfileServlet</servlet-name>
+     	<servlet-class>smartdesk.SAUpdateProfileServlet</servlet-class>
+     </servlet>
+     
+     <servlet-mapping>
+     	<servlet-name>SAUpdateProfileServlet</servlet-name>
+     	<url-pattern>/UpdateProfileServlet</url-pattern>
+     </servlet-mapping>
+     
+     <servlet>
+     	<servlet-name>SAprofileServlet</servlet-name>
+     	<servlet-class>smartdesk.SAprofileServle</servlet-class>
+     </servlet>
+     
+     <servlet-mapping>
+     	<servlet-name>SAprofileServle</servlet-name>
+     	<url-pattern>/profileServlet</url-pattern>
+     </servlet-mapping>
+     
+      <servlet>
+     	<servlet-name>SAloginServlet</servlet-name>
+     	<servlet-class>smartdesk.SAloginServlet</servlet-class>
+     </servlet>
+     
+     <servlet-mapping>
+     	<servlet-name>SAloginServlet</servlet-name>
+     	<url-pattern>/loginServlet</url-pattern>
+     </servlet-mapping>
+     
+       <servlet>
+     	<servlet-name>GetAllServeltArticle</servlet-name>
+     	<servlet-class>smartdesk.GetAllServeltArticle</servlet-class>
+     </servlet>
+     
+     <servlet-mapping>
+     	<servlet-name>GetAllServeltArticle</servlet-name>
+     	<url-pattern>/GetAllServeltArticle</url-pattern>
+     </servlet-mapping>
+
+</web-app>
